@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2026-12-15",
+      "prices": {
+        "on": 6.88,
+        "pb95": 5.9,
+        "pb98": 6.49
+      },
+      "summary": "Benzyna 95 – 5,90 zł/l, benzyna 98 – 6,49 zł/l, olej napędowy – 6,88. Maksymalne ceny detaliczne paliw obowiązujące 15 grudnia 2026 r.",
+      "title": "Maksymalna cena detaliczna paliw obowiązująca 15 grudnia 2026 r.",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-15-grudnia-2026-r"
+    },
+    {
       "date": "2026-12-10",
       "prices": {
         "on": 7.07,
@@ -54,18 +65,7 @@
       "summary": "Benzyna 95 – 5,99 zł/l, benzyna 98 – 6,63 zł/l, olej napędowy – 7,28 zł/l. Minister Energii podał nowe maksymalne ceny detaliczne paliw obowiązujące 4 grudnia 2026 r.",
       "title": "Maksymalna cena detaliczna paliw obowiązująca 4 grudnia 2026 r.",
       "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-4-grudnia-2026-r"
-    },
-    {
-      "date": "2026-12-03",
-      "prices": {
-        "on": 7.29,
-        "pb95": 5.96,
-        "pb98": 6.59
-      },
-      "summary": "Benzyna 95 – 5,96 zł/l, benzyna 98 – 6,59 zł/l, olej napędowy – 7,29 zł/l. Minister Energii podał nowe maksymalne ceny detaliczne paliw obowiązujące 3 grudnia 2026 r.",
-      "title": "Maksymalna cena detaliczna paliw obowiązująca 3 grudnia 2026 r.",
-      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-3-grudnia-2026-r"
     }
   ],
-  "lastUpdate": "2026-12-11T12:04:21Z"
+  "lastUpdate": "2026-12-14T12:44:21Z"
 }
