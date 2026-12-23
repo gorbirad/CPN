@@ -38,14 +38,14 @@ MONTHS = {
     "grudnia": 12,
 }
 ARTICLE_RE = re.compile(
-    r'<a[^>]+href="(?P<href>/web/energia/maksymalna-cena-detaliczna-paliw[^"]*)"[^>]*>'
+    r'<a[^>]+href="(?P<href>/web/energia/(?:maksymalna-cena|[^"/]*maksymaln[^"/]*ceny)-detaliczn[^"]*paliw[^"]*)"[^>]*>'
     r"(?P<title>.*?)</a>(?P<rest>.*?)(?=<a[^>]+href=\"/web/energia/|\Z)",
     re.I | re.S,
 )
 INTRO_RE = re.compile(r'<div class="intro">(?P<intro>.*?)</div>', re.I | re.S)
 TAG_RE = re.compile(r"<[^>]+>")
 DATE_RE = re.compile(
-    r"obowiazujaca-+(?:w-dniach-+)?(\d{1,2})(?:-+\d{1,2})?-+([a-z]+)"
+    r"obowiazujac[ae]-+(?:w-dniach-+)?(\d{1,2})(?:-+\d{1,2})?-+([a-z]+)"
     r"(?:-+\d{1,2}-+[a-z]+)?-+(\d{4})",
     re.I,
 )

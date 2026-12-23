@@ -26,6 +26,17 @@ def scheduled_now() -> datetime:
 
 
 class UpdateNewsTests(unittest.TestCase):
+    def test_parses_minister_announcement_article(self):
+        page = (
+            '<a href="/web/energia/minister-energii-podal-maksymalne-ceny-detaliczne-'
+            'paliw-obowiazujace-23-grudnia-2026-r">Minister Energii podał</a>'
+            '<div class="intro">Benzyna 95 – 5,92 zł/l, benzyna 98 – 6,55 zł/l, '
+            "olej napędowy – 6,91.</div>"
+        )
+        articles = update_news.parse_articles(page)
+        self.assertEqual(articles[0]["date"], "2026-12-23")
+        self.assertEqual(articles[0]["prices"]["on"], 6.91)
+
     def test_history_selects_articles_within_last_seven_days(self):
         today = date(2026, 10, 23)
         articles = [
