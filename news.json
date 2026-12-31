@@ -1,6 +1,17 @@
 {
   "articles": [
     {
+      "date": "2027-01-01",
+      "prices": {
+        "on": 6.85,
+        "pb95": 5.96,
+        "pb98": 6.59
+      },
+      "summary": "Benzyna 95 – 5,96 zł/l, benzyna 98 – 6,59 zł/l, olej napędowy – 6,85. Maksymalne ceny detaliczne paliw obowiązujące w dniach 1-4 stycznia 2027 r.",
+      "title": "Maksymalna cena detaliczna paliw obowiązująca w dniach 1-4 stycznia 2027 r.",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-1-4-stycznia-2027-r"
+    },
+    {
       "date": "2026-12-31",
       "prices": {
         "on": 6.82,
@@ -45,5 +56,5 @@
       "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-24-28-grudnia-2026-r"
     }
   ],
-  "lastUpdate": "2026-12-30T12:34:25Z"
+  "lastUpdate": "2026-12-31T11:24:26Z"
 }
